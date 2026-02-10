@@ -1,15 +1,10 @@
 
 from openai import OpenAI
 
-
-import os
-
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key=os.getenv("OPENROUTER_API_KEY")
+    api_key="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"
 )
-
-
 
 user_input = input("Ask a question: ")
 
